@@ -1,3 +1,5 @@
+ссылка на документ на google диске - https://goo.gl/ucVt7n
+
 | № | Testing Type | № | Checklist steps |  |
 | :---:         | :---         |:---:         |     :---      |          :--- |
 | 1 | Entry Point Testing | 1.1 |	проверить, что карандаш новый | |
