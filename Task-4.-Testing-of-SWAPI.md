@@ -1,1 +1,1 @@
-https://goo.gl/BhwTT1
+ссылка на документ на google диске - https://goo.gl/BhwTT1
